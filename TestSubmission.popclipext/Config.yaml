@@ -1,0 +1,3 @@
+#popclip
+name: Test Submission
+javascript: popclip.showText("Test Submission!");
